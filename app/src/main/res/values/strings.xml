@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Juego de los Dados</string>
+    <string name="juego_dados">JUEGO DE LOS DADOS</string>
+    <string name="jugar">Jugar</string>
+    <string name="reiniciar_partida">Reiniciar partida</string>
+    <string name="reiniciar_juego">Reiniciar juego</string>
+    <string name="volver_inicio">Volver al inicio</string>
+    <string name="corona">Corona del campeón</string>
+</resources>

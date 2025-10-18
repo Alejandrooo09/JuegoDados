@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Dice Game</string>
+    <string name="juego_dados">DICE GAME</string>
+    <string name="jugar">Play</string>
+    <string name="reiniciar_partida">Restart round</string>
+    <string name="reiniciar_juego">Restart game</string>
+    <string name="volver_inicio">Return to start</string>
+    <string name="corona">Champion crown</string>
+</resources>

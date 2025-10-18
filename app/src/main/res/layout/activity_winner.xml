@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="24dp">
+
+    <!-- Texto del ganador -->
+    <TextView
+        android:id="@+id/txtWinner"
+        android:text="¡HAS GANADO!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Imagen de victoria -->
+    <ImageView
+        android:id="@+id/imgCrown"
+        android:src="@drawable/victoria"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:contentDescription="@string/corona"
+        android:layout_marginBottom="16dp" />
+
+    <!-- NUEVO marcador -->
+    <TextView
+        android:id="@+id/txtMarcador"
+        android:text="Marcador"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Botones -->
+    <Button
+        android:id="@+id/btnVolverJuego"
+        android:text="Volver a jugar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnVolverInicio"
+        android:text="Volver al menú"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
